@@ -8,6 +8,7 @@ conda activate oma-comparative-pipeline
 
 # Install bioinformatics tools
 conda install -c bioconda omark
+conda install -c conda-forge ncbi-datasets-cli
 
 ### Python Package Requirements
 
